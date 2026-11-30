@@ -1,6 +1,6 @@
 # Roadmap
 
-WindiUI is under active development. This site documents the `0.9` development branch; what differs from
+WindiUI is under active development. This site documents `0.9`; what differs from
 `0.8.x` is listed in [Changes in 0.9](/changes-0.9), and what differs from `0.7.x` in [Changes in 0.8](/changes-0.8).
 
 The path from 0.7 to 1.0 is tracked in one GitHub issue:
